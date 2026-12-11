@@ -1,0 +1,14 @@
+{
+  "name": "EvacVR.Mochila.Editor",
+  "rootNamespace": "EvacVR.Editor",
+  "references": [
+    "EvacVR.Mochila",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

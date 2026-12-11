@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/EvacVR_MenuInicio.unity
+    guid: 9cefe9099bde6ca44abfcece8cdbc6f7
+  - enabled: 1
+    path: Assets/Scenes/EvacVR_Casa.unity
+    guid: d9bd6e3ff39757e5ac8435dd488345ed
+  - enabled: 1
+    path: Assets/Scenes/EvacVR_Evacuacion.unity
+    guid: af0e3f87add40284b81638880e7cf724
+  m_configObjects: {}

@@ -1,0 +1,10 @@
+{
+  "name": "EvacVR.Mochila",
+  "rootNamespace": "EvacVR",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": true
+}

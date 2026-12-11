@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 5eadce13490651ddac25333cdfe7891a
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  meshes:
+    globalScale: 1
+    useFileUnits: 1
+    useFileScale: 1
+    addColliders: 0
+    preserveHierarchy: 1
+    bakeAxisConversion: 1
+    keepQuads: 0
+    weldVertices: 1
+  importAnimation: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "name": "Manos",
+  "maps": [
+    {
+      "name": "Manos",
+      "id": "5aacc2f1-afec-5651-af30-d06e17e3a44d",
+      "actions": [
+        {
+          "name": "Agarrar",
+          "type": "Button",
+          "id": "820b4955-51c4-59c5-ad27-413446b756af",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Llevar",
+          "type": "Button",
+          "id": "af661493-0b7d-5159-9bb8-cb450ade87f9",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Acercar",
+          "type": "Button",
+          "id": "3e19421e-0288-5d2a-a2b0-eb067678f95c",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "5fec4605-ec88-57b3-8bc4-1d603f704cd6",
+          "path": "<Mouse>/leftButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "PC",
+          "action": "Agarrar",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "027be0b2-7433-50eb-ae7e-d1556f6c648c",
+          "path": "<Keyboard>/e",
+          "interactions": "",
+          "processors": "",
+          "groups": "PC",
+          "action": "Llevar",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "fb1a60e1-5989-53e0-9e61-67e364ffb83a",
+          "path": "<Keyboard>/f",
+          "interactions": "",
+          "processors": "",
+          "groups": "PC",
+          "action": "Acercar",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": [
+    {
+      "name": "PC",
+      "bindingGroup": "PC",
+      "devices": [
+        {
+          "devicePath": "<Keyboard>",
+          "isOptional": false,
+          "isOR": false
+        },
+        {
+          "devicePath": "<Mouse>",
+          "isOptional": false,
+          "isOR": false
+        }
+      ]
+    }
+  ]
+}

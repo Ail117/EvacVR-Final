@@ -1,0 +1,41 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]uild/
+/[Bb]uilds/
+
+# IDE generated files
+/.vs/
+/.idea/
+.vsconfig
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Auxiliary modeling and development files
+*.ms
+*.mcr
+*.mse
+*.max
+*.py
+*.pyw
+__pycache__/
+
+# Local development folders
+/Arte3D/
+/ReferenciaClase/
