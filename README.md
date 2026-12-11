@@ -1,4 +1,4 @@
-\# EvacVR: Emergency Backpack and Extreme Evacuation
+# EvacVR: Emergency Backpack and Extreme Evacuation
 
 
 
@@ -6,27 +6,27 @@ Proyecto final de Realidad Virtual y Aumentada.
 
 
 
-\*\*Instituto Politécnico Nacional\*\*  
+**Instituto Politécnico Nacional**  
 
-\*\*Escuela Superior de Cómputo\*\*
-
-
-
-\## Integrantes
+**Escuela Superior de Cómputo**
 
 
 
-\- Aragón Martínez Manuel Alejandro
-
-\- Castro Rodríguez Paola Yazmin
-
-\- Díaz Castañares Ailton David
-
-\- García Torres Ivana
+## Integrantes
 
 
 
-\## Descripción
+- Aragón Martínez Manuel Alejandro
+
+- Castro Rodríguez Paola Yazmin
+
+- Díaz Castañares Ailton David
+
+- García Torres Ivana
+
+
+
+## Descripción
 
 
 
@@ -34,57 +34,57 @@ EvacVR es un simulador interactivo desarrollado en Unity y C# que permite practi
 
 
 
-\## Ejecución
+## Ejecución
 
 
 
-1\. Descargar o clonar el repositorio.
+1. Descargar o clonar el repositorio.
 
-2\. Agregar el proyecto desde Unity Hub.
+2. Agregar el proyecto desde Unity Hub.
 
-3\. Utilizar la versión de Unity indicada en `ProjectSettings/ProjectVersion.txt`.
+3. Utilizar la versión de Unity indicada en `ProjectSettings/ProjectVersion.txt`.
 
-4\. Abrir la escena `Assets/Scenes/EvacVR\_MenuInicio.unity`.
+4. Abrir la escena `Assets/Scenes/EvacVR_MenuInicio.unity`.
 
-5\. Presionar Play.
-
-
-
-\## Tecnologías utilizadas
+5. Presionar Play.
 
 
 
-\- Unity.
-
-\- C#.
-
-\- Autodesk 3ds Max.
-
-\- New Input System.
-
-\- TextMesh Pro.
-
-\- UnityEngine.XR.
+## Tecnologías utilizadas
 
 
 
-\## Recursos y créditos
+- Unity.
+
+- C#.
+
+- Autodesk 3ds Max.
+
+- New Input System.
+
+- TextMesh Pro.
+
+- UnityEngine.XR.
 
 
 
-\- Modelos de mobiliario: Quaternius, Ultimate House Interior Pack, licencia CC0 1.0.
-
-\- Audio de alarma: Pixabay.
-
-\- Recursos de interfaz: TextMesh Pro, proporcionado por Unity.
-
-\- Controlador base de movimiento: material de clase.
-
-\- Modelos, escenarios, materiales, configuraciones y mecánicas desarrollados o integrados por el equipo.
+## Recursos y créditos
 
 
 
-\## Alcance de la entrega
+- Modelos de mobiliario: Quaternius, Ultimate House Interior Pack, licencia CC0 1.0.
+
+- Audio de alarma: Pixabay.
+
+- Recursos de interfaz: TextMesh Pro, proporcionado por Unity.
+
+- Controlador base de movimiento: material de clase.
+
+- Modelos, escenarios, materiales, configuraciones y mecánicas desarrollados o integrados por el equipo.
+
+
+
+## Alcance de la entrega
 
 
 
